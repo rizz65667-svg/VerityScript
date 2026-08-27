@@ -1408,7 +1408,7 @@ function spawnVerity(pos, isRespawnCall)
     task.spawn(function()
         hasIntroduced = true
         isVerityBusy = true
-        playVeritySpeech("Hellooo I'm Verity, your personal helper friend. Ask me anything; I know everything.", TALKING_FACE)
+        playVeritySpeech("Hello! I'm Verity, your personal helper friend. Ask me anything; I know everything.", TALKING_FACE)
         isVerityBusy = false
     end)
 end
