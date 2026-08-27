@@ -17,8 +17,8 @@ local FISH_VOICE_ID = "42bfd48f5d764b029546636950c24dcb"
 -- ACTIVE MODEL CHOICE: "Mistral" or "OpenRouter"
 local currentAIModel = "Mistral"
 
--- ACTIVE AI LANGUAGE: "id" (Indonesian) or "en" (English)
-local currentLanguage = "id"
+-- ACTIVE AI LANGUAGE: "en" (Indonesian) or "en" (English)
+local currentLanguage = "en"
 
 -- ===================== BEAT SYNC (biar mantul pas sama ketukan lagu) =====================
 -- Dari hasil analisa audio recording lu, bagian lagu yg kebawa pas Verity jatuh & mantul
